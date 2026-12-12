@@ -1,41 +1,43 @@
 <!doctype html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4efe4">
-  <meta name="description" content="A small celebration of hayacas: Venezuela's leaf-wrapped holiday dish, made for sharing and remembered family by family.">
-  <title>Hayacas — A table, wrapped in leaves</title>
+  <meta name="description" content="Hayacas colombianas: una tradición de diciembre, una receta familiar de cuatro generaciones y el relevo de Lety y Luisa Fernanda a Renata.">
+  <meta property="og:title" content="Hayacas — El sabor de diciembre">
+  <meta property="og:description" content="Una receta familiar, cuatro generaciones y el sabor de Colombia en cada hayaca.">
+  <title>Hayacas — El sabor de diciembre, envuelto en tradición</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
   <header class="topbar">
-    <a class="wordmark" href="#top" aria-label="Hayacas home"><span class="mark" aria-hidden="true">H</span><span>hayacas</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#dish">The dish</a>
-      <a href="#gathering">The gathering</a>
-      <a href="#table">At the table</a>
+    <a class="wordmark" href="#inicio" aria-label="Hayacas, inicio"><span class="mark" aria-hidden="true">H</span><span>hayacas</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#producto">La hayaca</a>
+      <a href="#historia">Su historia</a>
+      <a href="#legado">El legado</a>
     </nav>
-    <a class="top-link" href="#sources">Explore the story <span aria-hidden="true">↗</span></a>
+    <a class="top-link" href="#diciembre">Sabor de diciembre <span aria-hidden="true">↘</span></a>
   </header>
 
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="titulo-principal">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> A Venezuelan table tradition</p>
-        <h1 id="hero-title">Some recipes<br>carry a whole <em>table</em><br>with them.</h1>
-        <p class="hero-intro">Hayacas are more than a dish wrapped in plantain leaves. They’re a reason to gather, a recipe shaped by many hands, and a taste of home—wherever home is.</p>
+        <p class="eyebrow"><span class="eyebrow-line"></span> Tradición hecha en Colombia</p>
+        <h1 id="titulo-principal">El sabor de diciembre,<br>envuelto en <em>tradición.</em></h1>
+        <p class="hero-intro">Hayacas para celebrar a Colombia: masa de maíz, un guiso lleno de sabor y una hoja que guarda mucho más que una receta. Guarda recuerdos, encuentros y el cariño de quienes las preparan.</p>
         <div class="hero-actions">
-          <a class="button button-dark" href="#dish">Meet the hayaca <span aria-hidden="true">↓</span></a>
-          <a class="text-link" href="#gathering">Why it brings people together</a>
+          <a class="button button-dark" href="#producto">Conoce la hayaca <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#legado">Cuatro generaciones, una receta</a>
         </div>
-        <p class="hero-note"><span class="note-dot"></span> Made together. Shared around the table.</p>
+        <p class="hero-note"><span class="note-dot"></span> Hechas para compartir. Hechas para volver.</p>
       </div>
-      <div class="hero-art" role="img" aria-label="An illustrated hayaca wrapped in a glossy green plantain leaf">
+      <div class="hero-art" role="img" aria-label="Ilustración de una hayaca envuelta en hoja de plátano, con los colores cálidos de diciembre">
         <div class="sun-disc"></div>
         <div class="art-caption art-caption-top">envuelta en hoja</div>
         <div class="leaf leaf-back"></div>
@@ -55,78 +57,106 @@
       <div class="hero-index"><span>01</span><span class="index-rule"></span><span>04</span></div>
     </section>
 
-    <section class="dish section-grid" id="dish" aria-labelledby="dish-title">
-      <div class="section-label"><span>01 / The dish</span><span class="label-rule"></span></div>
+    <section class="dish section-grid" id="producto" aria-labelledby="titulo-producto">
+      <div class="section-label"><span>01 / El producto</span><span class="label-rule"></span></div>
       <div class="dish-content">
-        <p class="eyebrow eyebrow-rust">A little parcel of history</p>
-        <h2 id="dish-title">A world of flavor,<br><em>folded by hand.</em></h2>
-        <p class="body-large">At its heart, a hayaca brings together corn dough, a savory guiso, and a careful wrapping of plantain leaf. The details change from kitchen to kitchen—and that’s part of the story.</p>
-        <div class="ingredients" aria-label="Three parts of a hayaca">
+        <p class="eyebrow eyebrow-rust">Un envoltorio lleno de sabor</p>
+        <h2 id="titulo-producto">Maíz, guiso y hoja.<br><em>Así comienza.</em></h2>
+        <p class="body-large">La hayaca reúne una masa de maíz y un guiso sazonado dentro de una hoja de plátano o bijao, cuidadosamente doblada y amarrada. Cada región y cada familia le dan su propio toque; la nuestra conserva una misma receta, generación tras generación.</p>
+        <div class="ingredients" aria-label="Elementos de una hayaca">
           <article class="ingredient">
             <span class="ingredient-num">01</span>
-            <h3>The masa</h3>
-            <p>Corn dough, often colored a deep golden hue with onoto.</p>
+            <h3>La masa</h3>
+            <p>Maíz preparado con el color y la sazón que abrazan cada bocado.</p>
           </article>
           <article class="ingredient">
             <span class="ingredient-num">02</span>
-            <h3>The guiso</h3>
-            <p>A richly seasoned filling, with recipes that vary by region and family.</p>
+            <h3>El guiso</h3>
+            <p>El corazón sabroso de la hayaca, hecho con la receta de la familia.</p>
           </article>
           <article class="ingredient">
             <span class="ingredient-num">03</span>
-            <h3>The leaf</h3>
-            <p>Plantain leaves wrap the parcel and bring their own gentle aroma.</p>
+            <h3>La hoja</h3>
+            <p>Plátano o bijao: el abrazo natural que envuelve y cocina la tradición.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="gathering" id="gathering" aria-labelledby="gathering-title">
+    <section class="gathering" id="diciembre" aria-labelledby="titulo-diciembre">
       <div class="gathering-art" aria-hidden="true">
         <div class="table-ring ring-a"></div><div class="table-ring ring-b"></div><div class="table-ring ring-c"></div>
-        <div class="table-center"><span>la mesa</span><span>se comparte</span></div>
-        <span class="orbit orbit-a">masa</span><span class="orbit orbit-b">guiso</span><span class="orbit orbit-c">hoja</span><span class="orbit orbit-d">familia</span>
+        <div class="table-center"><span>la mesa</span><span>colombiana</span></div>
+        <span class="orbit orbit-a">maíz</span><span class="orbit orbit-b">cariño</span><span class="orbit orbit-c">diciembre</span><span class="orbit orbit-d">familia</span>
       </div>
       <div class="gathering-copy">
-        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> More than a recipe</p>
-        <h2 id="gathering-title">The best part<br>happens <em>together.</em></h2>
-        <p>Preparing hayacas can turn a kitchen into a gathering place: one person tends the guiso, another readies the leaves, someone else folds and ties. The work is shared, and so is the meal.</p>
-        <p class="gathering-aside">In many Venezuelan homes, hayacas are closely tied to the Christmas season. Every family—and every region—has its own way.</p>
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> La magia de la temporada</p>
+        <h2 id="titulo-diciembre">Diciembre sabe<br>a <em>estar juntos.</em></h2>
+        <p>Vuelven las novenas, la música, las conversaciones largas y ese aroma que sale de la cocina. En la mesa colombiana, la hayaca reúne manos, historias y generaciones alrededor de una celebración hecha en casa.</p>
+        <p class="gathering-aside">Una hayaca se prepara con tiempo, se comparte sin afán y se recuerda mucho después de que se acaba diciembre.</p>
       </div>
       <span class="section-watermark" aria-hidden="true">en familia</span>
     </section>
 
-    <section class="table-section" id="table" aria-labelledby="table-title">
-      <div class="section-label"><span>02 / Around the table</span><span class="label-rule"></span></div>
+    <section class="table-section history-section" id="historia" aria-labelledby="titulo-historia">
+      <div class="section-label"><span>02 / Historia y raíces</span><span class="label-rule"></span></div>
       <div class="table-head">
-        <h2 id="table-title">No two tables<br>tell it <em>the same.</em></h2>
-        <p>Hayacas have regional variations, and family recipes carry their own signatures. There isn’t just one version to get right—there are many traditions to keep alive.</p>
+        <h2 id="titulo-historia">Una historia que<br>se cocina en <em>Colombia.</em></h2>
+        <p>La hayaca hace parte de una amplia tradición colombiana de masas y guisos envueltos en hojas. Su forma, su relleno y hasta el nombre cambian con el territorio y con las costumbres de cada casa.</p>
       </div>
-      <div class="table-quote">
-        <span class="quote-mark" aria-hidden="true">“</span>
-        <blockquote>Folded by many hands.<br>Remembered by every family.</blockquote>
-        <span class="quote-caption">A small tribute to the people who make them</span>
+      <div class="history-note">
+        <span class="history-mark" aria-hidden="true">CO</span>
+        <div>
+          <h3>Una huella en la cocina Caribe</h3>
+          <p>El Ministerio de Cultura de Colombia registra hayacas de Cartagena y documenta los envueltos de maíz, carnes y hojas de bijao o plátano como parte de las cocinas tradicionales del Caribe, presentes en fechas especiales como Navidad, Año Nuevo y otras celebraciones.</p>
+          <a href="https://patrimonio.mincultura.gov.co/SiteAssets/Paginas/Publicaciones-biblioteca-cocinas/biblioteca%2015.pdf" target="_blank" rel="noreferrer">Leer el archivo de Cocinas Tradicionales de Colombia ↗</a>
+        </div>
       </div>
     </section>
 
-    <section class="closing" aria-labelledby="closing-title">
+    <section class="legacy-section" id="legado" aria-labelledby="titulo-legado">
+      <div class="legacy-copy">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span> La historia de esta familia</p>
+        <h2 id="titulo-legado">Cuatro generaciones.<br><em>Una misma receta.</em></h2>
+        <p>Hay recetas que pasan de mano en mano y nunca pierden su esencia. Esta ha unido a cuatro generaciones de la familia: durante 40 años, Lety y Luisa Fernanda han preparado estas hayacas con el mismo saber y cariño.</p>
+        <p class="legacy-highlight">Hoy Renata recibe la batuta. La tradición sigue viva; ahora, en sus manos.</p>
+      </div>
+      <div class="legacy-timeline" aria-label="El relevo de la receta familiar">
+        <article class="legacy-step">
+          <span class="legacy-step-num">01</span>
+          <div><h3>La receta</h3><p>Cuatro generaciones la han conservado.</p></div>
+          <span class="legacy-tag">Una misma tradición</span>
+        </article>
+        <article class="legacy-step">
+          <span class="legacy-step-num">02</span>
+          <div><h3>Lety y Luisa Fernanda</h3><p>40 años preparando y compartiendo estas hayacas.</p></div>
+          <span class="legacy-tag">La experiencia</span>
+        </article>
+        <article class="legacy-step legacy-step-current">
+          <span class="legacy-step-num">03</span>
+          <div><h3>Renata</h3><p>Recibe el relevo y lleva la historia hacia adelante.</p></div>
+          <span class="legacy-tag">La nueva generación</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing" aria-labelledby="titulo-cierre">
       <p class="eyebrow"><span class="eyebrow-line"></span> Hayacas · Hechas para compartir</p>
-      <h2 id="closing-title">Pass a little<br><em>tradition around.</em></h2>
-      <a class="button button-light" href="#top">Back to the beginning <span aria-hidden="true">↑</span></a>
+      <h2 id="titulo-cierre">Que la tradición<br><em>siga pasando.</em></h2>
+      <a class="button button-light" href="#inicio">Volver al comienzo <span aria-hidden="true">↑</span></a>
       <div class="closing-leaf closing-leaf-one" aria-hidden="true"></div>
       <div class="closing-leaf closing-leaf-two" aria-hidden="true"></div>
     </section>
   </main>
 
-  <footer class="footer" id="sources">
-    <a class="wordmark footer-mark" href="#top"><span class="mark" aria-hidden="true">H</span><span>hayacas</span></a>
-    <p>A little corner for a dish with a lot of heart.</p>
+  <footer class="footer" id="fuentes">
+    <a class="wordmark footer-mark" href="#inicio"><span class="mark" aria-hidden="true">H</span><span>hayacas</span></a>
+    <p>Una tradición de Colombia, hecha con historia y cariño.</p>
     <div class="footer-sources">
-      <span>Further reading</span>
-      <a href="https://www.mincultura.gob.ve/noticias/venezuela-postulara-la-hallaca-como-patrimonio-cultural-inmaterial-de-la-humanidad-ante-la-unesc" target="_blank" rel="noreferrer">Venezuela’s Ministry of Culture ↗</a>
-      <a href="https://revista.uny.edu.ve/ojs/index.php/en-prospectiva/article/view/178" target="_blank" rel="noreferrer">University of Yacambú · Hallaca history ↗</a>
+      <span>Fuente de historia culinaria</span>
+      <a href="https://patrimonio.mincultura.gov.co/SiteAssets/Paginas/Publicaciones-biblioteca-cocinas/biblioteca%2015.pdf" target="_blank" rel="noreferrer">Ministerio de Cultura · Cocinas Tradicionales de Colombia ↗</a>
     </div>
-    <small>© <span id="year">2026</span> Hayacas. Made with care.</small>
+    <small>© 2026 Hayacas. Hechas con cariño.</small>
   </footer>
 </body>
 </html>
